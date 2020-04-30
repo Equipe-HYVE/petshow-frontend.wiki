@@ -1,5 +1,31 @@
 Welcome to the petshow-frontend wiki!
 
+# PI1A5-EQUIPE HYPE
+**NOME DO PROJETO**: PETSHOW
+
+Professores| Prontuário | e-mail
+---|---|---
+JOSE BRAZ DE ARAUJO | 1569520 | jose.ba@ifsp.edu.br
+AIRES | | aires@ifsp.edu.br
+
+INTEGRANTES | Prontuário | e-mail
+---|---|---
+NATHALIA FISCHER FINAZZI PORTO | SP3013464
+THIAGO XAVIER RODRIGUES DE ALMEIDA | SP301343X
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 JOSE BRAZ DE ARAUJO - Matrícula: 1569520
 jose.ba@ifsp.edu.br
 aires@ifsp.edu.br
@@ -7,7 +33,7 @@ aires@ifsp.edu.br
 https://dicas.ivanfm.com/aulas/pi1a5.html
 https://svn.spo.ifsp.edu.br/svn/a6pgp/
 
-Link para conferências:
+**Link para conferências:**
 https://hangouts.google.com/call/NyX55tdAYqEXh0d4JQMEAEEE
 
 GRUPO Hyve
