@@ -44,10 +44,10 @@ https://svn.spo.ifsp.edu.br/svn/a6pgp/
 Nome da pasta:          /S202001-PI
 https://svn.spo.ifsp.edu.br/svn/a6pgp/S202001-PI/HYVE/Documentos/
 
-**TEMA ESCOLHIDO:**         geolocalização de serviços de petshop
-BLOG: https://hyve2020.wordpress.com/
-FEED: http://feeds.feedburner.com/hyve2020
-Canal youtube: https://www.youtube.com/channel/UC5SxT08_h7W4swmcwIooLnw/
+**TEMA ESCOLHIDO:**  geolocalização de serviços de petshop
+> BLOG: https://hyve2020.wordpress.com/
+> FEED: http://feeds.feedburner.com/hyve2020
+> Canal youtube: https://www.youtube.com/channel/UC5SxT08_h7W4swmcwIooLnw/
 
 **MVP** (Minimum Value Product):
 Geolocalização
