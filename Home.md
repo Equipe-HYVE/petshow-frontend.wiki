@@ -24,7 +24,7 @@ https://www.overleaf.com/project/5e8075eb1788600001099b83
 
 **Heroku:** https://www.heroku.com/
 
-**XODO **(enviar arquivo final texto):
+**XODO** (enviar arquivo final texto):
 https://www.xodo.com/app/#/collab/7a1588e0-131c-4c74-a92b-674bba81cad4
 
 **GITHUB:**
