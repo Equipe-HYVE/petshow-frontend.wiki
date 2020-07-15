@@ -1,6 +1,6 @@
 Welcome to the petshow-frontend wiki!
 
-# PI1A5-EQUIPE HYPE
+# PI1A5-EQUIPE HYVE
 **NOME DO PROJETO**: PETSHOW
 
 Professores| Prontuário | e-mail
