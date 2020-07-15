@@ -28,8 +28,8 @@ https://www.overleaf.com/project/5e8075eb1788600001099b83
 https://www.xodo.com/app/#/collab/7a1588e0-131c-4c74-a92b-674bba81cad4
 
 **GITHUB:**
-> * **Front:**https://github.com/gaugsouza/petshow-frontend
-> * **Back:**https://github.com/gaugsouza/petshow-backend
+> * Front: https://github.com/gaugsouza/petshow-frontend
+> * Back: https://github.com/gaugsouza/petshow-backend
 
 **ZENHUB:**
 https://app.zenhub.com/workspaces/petshow-5e6978526d0e6d4d8980d0f6/board?repos=245905780
