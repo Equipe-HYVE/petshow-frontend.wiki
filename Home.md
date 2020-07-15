@@ -44,7 +44,7 @@ https://svn.spo.ifsp.edu.br/svn/a6pgp/
 Nome da pasta:          /S202001-PI
 https://svn.spo.ifsp.edu.br/svn/a6pgp/S202001-PI/HYVE/Documentos/
 
-**TEMA ESCOLHIDO: **         geolocalização de serviços de petshop
+**TEMA ESCOLHIDO:**         geolocalização de serviços de petshop
 BLOG: https://hyve2020.wordpress.com/
 FEED: http://feeds.feedburner.com/hyve2020
 Canal youtube: https://www.youtube.com/channel/UC5SxT08_h7W4swmcwIooLnw/
@@ -71,13 +71,13 @@ Animais que atendem
 Adicionar novas lojas/usuários pelo cliente
 Próprio sistema de agendamento e contratação de serviços
 
-**PRIMEIRA ENTREGA: ** 03/03/2020
+**PRIMEIRA ENTREGA:** 03/03/2020
 
-**SEGUNDA ENTREGA: ** 08/04/2020
+**SEGUNDA ENTREGA:** 08/04/2020
 
-**TERCEIRA ENTREGA: **
+**TERCEIRA ENTREGA:**
 
-**QUARTA ENTREGA: ** 
+**QUARTA ENTREGA:** 
 
 
 **LaTeX** 
