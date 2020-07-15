@@ -23,8 +23,6 @@ https://hangouts.google.com/call/NyX55tdAYqEXh0d4JQMEAEEE
 https://www.overleaf.com/project/5e8075eb1788600001099b83
 
 **Heroku:** https://www.heroku.com/
-Email: calebenhos@gmail.com
-Senha: Abacatelantejoula_123
 
 **XODO **(enviar arquivo final texto):
 https://www.xodo.com/app/#/collab/7a1588e0-131c-4c74-a92b-674bba81cad4
