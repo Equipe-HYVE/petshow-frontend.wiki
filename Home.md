@@ -94,7 +94,7 @@ https://trello.com/b/uKQzYY7a/lpi1a5-projeto
 Gestão de projetos - PMbook, SCRUM, 
 Metodologia de desenvolvimento de sistemas - xp, análise de atividades baseadas em UML
 
-**Sites uteis:**
+**Sites úteis:**
 SVN
 https://tortoisesvn.net/downloads.html
 https://pt.wikihow.com/Instalar-o-Subversion-no-Mac-OS-X
