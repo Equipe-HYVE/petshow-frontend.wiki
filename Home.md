@@ -28,8 +28,8 @@ https://www.overleaf.com/project/5e8075eb1788600001099b83
 https://www.xodo.com/app/#/collab/7a1588e0-131c-4c74-a92b-674bba81cad4
 
 **GITHUB:**
-> Front: https://github.com/gaugsouza/petshow-frontend
-> Back: https://github.com/gaugsouza/petshow-backend
+* Front: https://github.com/gaugsouza/petshow-frontend
+* Back: https://github.com/gaugsouza/petshow-backend
 
 **ZENHUB:**
 https://app.zenhub.com/workspaces/petshow-5e6978526d0e6d4d8980d0f6/board?repos=245905780
@@ -45,31 +45,31 @@ Nome da pasta:          /S202001-PI
 https://svn.spo.ifsp.edu.br/svn/a6pgp/S202001-PI/HYVE/Documentos/
 
 **TEMA ESCOLHIDO:**  geolocalização de serviços de petshop
-> BLOG: https://hyve2020.wordpress.com/
-> FEED: http://feeds.feedburner.com/hyve2020
-> Canal youtube: https://www.youtube.com/channel/UC5SxT08_h7W4swmcwIooLnw/
+* BLOG: https://hyve2020.wordpress.com/
+* FEED: http://feeds.feedburner.com/hyve2020
+* Canal youtube: https://www.youtube.com/channel/UC5SxT08_h7W4swmcwIooLnw/
 
 **MVP** (Minimum Value Product):
-Geolocalização
-Listagem de serviços
-Avaliação detalhada
+> * Geolocalização
+> * Listagem de serviços
+> * Avaliação detalhada
 
 **EXPANSÃO:**
-Mapeamento de uma maior amplitude de serviços:
-Funeral
-Creche
-Hotel
-Restaurantes que aceitam pets
-Veterinária
-Filtros na listagem e na geolocalização
-Possibilidade de comparação de estabelecimentos
-Classificacao de cor no mapa conforme avaliação (Visualização dos estabelecimentos em mapa com formatação condicional de acordo com a avaliação do estabelecimento ou de acordo com o preço médio dos serviços)
-Estimativa de preço (Mapeamento dos preços dos serviços)
-Verificar preços
-API para calcular valor médio, diperssao
-Animais que atendem
-Adicionar novas lojas/usuários pelo cliente
-Próprio sistema de agendamento e contratação de serviços
+> * Mapeamento de uma maior amplitude de serviços:
+> * Funeral
+> * Creche
+> * Hotel
+> * Restaurantes que aceitam pets
+> * Veterinária
+> * Filtros na listagem e na geolocalização
+> * Possibilidade de comparação de estabelecimentos
+> * Classificacao de cor no mapa conforme avaliação (Visualização dos estabelecimentos em mapa com formatação condicional de acordo com a avaliação do estabelecimento ou de acordo com o preço médio dos serviços)
+> * Estimativa de preço (Mapeamento dos preços dos serviços)
+> * Verificar preços
+> * API para calcular valor médio, diperssao
+> * Animais que atendem
+> * Adicionar novas lojas/usuários pelo cliente
+> * Próprio sistema de agendamento e contratação de serviços
 
 **PRIMEIRA ENTREGA:** 03/03/2020
 
