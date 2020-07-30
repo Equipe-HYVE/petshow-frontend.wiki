@@ -82,10 +82,10 @@ https://svn.spo.ifsp.edu.br/svn/a6pgp/S202001-PI/HYVE/Documentos/
 
 **LaTeX** 
 Pessoal aqui tem um tutorial simples de LaTeX para quem nunca usou e vai usar na documentação, não é um bicho de 7 cabeças não:
-https://www.latex-tutorial.com/tutorials
-https://docente.ifrn.edu.br/julianaschivani/disciplinas/midias-educacionais/latex-modelo-para-artigo-cientifico-de-acordo-com-a-abnt/view
-https://www.overleaf.com/project/58a3a66af9bb74023ba1bd56
-EXEMPLO: file:///C:/Users/user/Downloads/proposta.pdf
+* https://www.latex-tutorial.com/tutorials
+* https://docente.ifrn.edu.br/julianaschivani/disciplinas/midias-educacionais/latex-modelo-para-artigo-cientifico-de-acordo-com-a-abnt/view
+* https://www.overleaf.com/project/58a3a66af9bb74023ba1bd56
+* EXEMPLO: file:///C:/Users/user/Downloads/proposta.pdf
 
 **OUTRAS OPCOES DE TEMAS:**
 https://trello.com/b/uKQzYY7a/lpi1a5-projeto
@@ -94,19 +94,20 @@ https://trello.com/b/uKQzYY7a/lpi1a5-projeto
 Gestão de projetos - PMbook, SCRUM, 
 Metodologia de desenvolvimento de sistemas - xp, análise de atividades baseadas em UML
 
-
 **ESTUDAR:**
 Frameworks:
-https://www.baeldung.com/spring-beans-factory-methods
-https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring
-https://www.baeldung.com/java-facade-pattern
-https://springframework.guru/gang-of-four-design-patterns/factory-method-design-pattern/
-http://www.querydsl.com/static/querydsl/latest/reference/html/ch02.html#jpa_integration
-https://www.baeldung.com/java-proxy-pattern
+* https://www.baeldung.com/spring-beans-factory-methods
+* https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring
+* https://www.baeldung.com/java-facade-pattern
+* https://springframework.guru/gang-of-four-design-patterns/factory-method-design-pattern/
+* http://www.querydsl.com/static/querydsl/latest/reference/html/ch02.html#jpa_integration
+* https://www.baeldung.com/java-proxy-pattern
+
 Spring Security:
-https://www.baeldung.com/spring-security-registration-password-encoding-bcrypt
+* https://www.baeldung.com/spring-security-registration-password-encoding-bcrypt
+
 PWA:
-https://youtu.be/6Y4M39wvtMc
+* https://youtu.be/6Y4M39wvtMc
 https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps
 
 **Sites úteis:**
