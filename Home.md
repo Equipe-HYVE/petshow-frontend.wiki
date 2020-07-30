@@ -94,6 +94,21 @@ https://trello.com/b/uKQzYY7a/lpi1a5-projeto
 Gestão de projetos - PMbook, SCRUM, 
 Metodologia de desenvolvimento de sistemas - xp, análise de atividades baseadas em UML
 
+
+**ESTUDAR:**
+Frameworks:
+https://www.baeldung.com/spring-beans-factory-methods
+https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring
+https://www.baeldung.com/java-facade-pattern
+https://springframework.guru/gang-of-four-design-patterns/factory-method-design-pattern/
+http://www.querydsl.com/static/querydsl/latest/reference/html/ch02.html#jpa_integration
+https://www.baeldung.com/java-proxy-pattern
+Spring Security:
+https://www.baeldung.com/spring-security-registration-password-encoding-bcrypt
+PWA:
+https://youtu.be/6Y4M39wvtMc
+https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps
+
 **Sites úteis:**
 SVN
 https://tortoisesvn.net/downloads.html
