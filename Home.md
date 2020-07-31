@@ -59,6 +59,7 @@ https://svn.spo.ifsp.edu.br/svn/a6pgp/S202001-PI/HYVE/Documentos/
 > * Funeral
 > * Creche
 > * Hotel
+> * Taxi dog
 > * Restaurantes que aceitam pets
 > * Veterinária
 > * Filtros na listagem e na geolocalização
